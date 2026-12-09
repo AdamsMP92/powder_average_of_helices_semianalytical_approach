@@ -1,5 +1,7 @@
 # Semianalytical helix-SANS data generation
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25014320.svg)](https://doi.org/10.5281/zenodo.25014320)
+
 Code for the semianalytical results in *Powder-averaged spin-flip SANS from
 helical magnetic structures*: Figures 2, 4, and 5. This folder contains the
 source code, environment definition, and generated NPZ data, PNG figures,
