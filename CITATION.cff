@@ -5,14 +5,16 @@ title: >-
   semianalytical code and data
 message: >-
   If you use this software or the accompanying data, please cite this package.
+# CFF 1.2 supports one affiliation string per person. The paper and Zenodo
+# record additionally associate Sivarenjini Shan with the University of
+# Luxembourg and Michael P. Adams with the Center for Free-Electron Laser
+# Science.
 authors:
   - family-names: Shan
     given-names: Sivarenjini
     orcid: "https://orcid.org/0009-0001-6777-1462"
     affiliation: >-
-      Institut Laue-Langevin, 71 Avenue des Martyrs, 38042 Grenoble, France;
-      Department of Physics and Materials Science, University of Luxembourg,
-      162A Avenue de la Faïencerie, L-1511 Luxembourg, Grand Duchy of Luxembourg
+      Institut Laue-Langevin, 71 Avenue des Martyrs, 38042 Grenoble, France
   - family-names: Steinke
     given-names: Nina-Juliane
     orcid: "https://orcid.org/0000-0002-0207-6071"
@@ -35,9 +37,7 @@ authors:
     orcid: "https://orcid.org/0000-0001-9269-8087"
     affiliation: >-
       Max Planck Institute for the Structure and Dynamics of Matter,
-      Luruper Chaussee 149, D-22761 Hamburg, Germany;
-      Center for Free-Electron Laser Science, Notkestraße 85,
-      D-22607 Hamburg, Germany
+      Luruper Chaussee 149, D-22761 Hamburg, Germany
 abstract: >-
   Source code and generated data accompanying the semianalytical results
   (Figures 2, 4, and 5) in "Powder-averaged spin-flip SANS from helical
