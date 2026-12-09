@@ -1,0 +1,32 @@
+[workspace]
+name = "helix-semianalytical-averaging"
+version = "0.1.0"
+description = "Data generation and plotting for the semianalytical helix-SANS results"
+channels = ["conda-forge"]
+platforms = ["osx-arm64"]
+
+[dependencies]
+python = "3.11.*"
+numpy = ">=1.26,<3"
+matplotlib-base = ">=3.8,<4"
+pillow = ">=10,<13"
+scipy = ">=1.13,<2"
+
+[pypi-dependencies]
+paperfig = { git = "https://github.com/AdamsMP92/paperfig.git" }
+
+[activation.env]
+OPENBLAS_NUM_THREADS = "1"
+OMP_NUM_THREADS = "1"
+MPLBACKEND = "Agg"
+MPLCONFIGDIR = ".mplconfig"
+
+[tasks]
+data-fig2 = "python -m src.data_generation.gen_data_fig2"
+data-fig4 = "python -m src.data_generation.gen_data_fig4"
+data-fig5 = "python -m src.data_generation.gen_data_fig5"
+data = "python -m src.data_generation.gen_data_fig2 && python -m src.data_generation.gen_data_fig4 && python -m src.data_generation.gen_data_fig5"
+fig2 = "python -m src.plotting.plot_figs_2_and_4 --panel-scale 0.75 --data data/fig2_data.npz --output data/fig2.png"
+fig4 = "python -m src.plotting.plot_figs_2_and_4 --panel-scale 0.75 --data data/fig4_data.npz --output data/fig4.png"
+fig5 = "python -m src.plotting.plot_fig5 --panel-scale 0.75"
+export-csv = "python -m src.data_generation.export_fig2_fig4_csv"
