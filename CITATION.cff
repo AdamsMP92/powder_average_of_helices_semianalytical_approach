@@ -1,0 +1,61 @@
+cff-version: 1.2.0
+type: software
+title: >-
+  Powder-averaged spin-flip SANS from helical magnetic structures:
+  semianalytical code and data
+message: >-
+  If you use this software or the accompanying data, please cite this package.
+authors:
+  - family-names: Shan
+    given-names: Sivarenjini
+    orcid: "https://orcid.org/0009-0001-6777-1462"
+    affiliation: >-
+      Institut Laue-Langevin, 71 Avenue des Martyrs, 38042 Grenoble, France;
+      Department of Physics and Materials Science, University of Luxembourg,
+      162A Avenue de la Faïencerie, L-1511 Luxembourg, Grand Duchy of Luxembourg
+  - family-names: Steinke
+    given-names: Nina-Juliane
+    orcid: "https://orcid.org/0000-0002-0207-6071"
+    affiliation: >-
+      Institut Laue-Langevin, 71 Avenue des Martyrs, 38042 Grenoble, France
+  - family-names: Kuchkin
+    given-names: Vladyslav M.
+    orcid: "https://orcid.org/0000-0002-3119-320X"
+    affiliation: >-
+      Department of Physics and Materials Science, University of Luxembourg,
+      162A Avenue de la Faïencerie, L-1511 Luxembourg, Grand Duchy of Luxembourg
+  - family-names: Michels
+    given-names: Andreas
+    orcid: "https://orcid.org/0000-0002-2786-295X"
+    affiliation: >-
+      Department of Physics and Materials Science, University of Luxembourg,
+      162A Avenue de la Faïencerie, L-1511 Luxembourg, Grand Duchy of Luxembourg
+  - family-names: Adams
+    given-names: Michael P.
+    orcid: "https://orcid.org/0000-0001-9269-8087"
+    affiliation: >-
+      Max Planck Institute for the Structure and Dynamics of Matter,
+      Luruper Chaussee 149, D-22761 Hamburg, Germany;
+      Center for Free-Electron Laser Science, Notkestraße 85,
+      D-22607 Hamburg, Germany
+abstract: >-
+  Source code and generated data accompanying the semianalytical results
+  (Figures 2, 4, and 5) in "Powder-averaged spin-flip SANS from helical
+  magnetic structures". The package implements analytical Fourier amplitudes
+  and numerical orientational averaging for helical magnetization textures
+  with Gaussian and spherical envelopes, together with a fixed cubic
+  envelope. It provides unpolarized and spin-flip SANS cross sections in
+  perpendicular and parallel geometries, analytical reference functions,
+  convergence comparisons, and data-generation and plotting scripts.
+  The data.zip archive contains NPZ datasets, CSV exports, and PNG figures;
+  pixi.toml and pixi.lock define the computational environment.
+  The separate NuMagSANS calculations are not included.
+keywords:
+  - magnetic small-angle neutron scattering
+  - polarized neutron scattering
+  - helical magnetism
+  - powder averaging
+  - semianalytical modelling
+  - reproducible research
+license: MIT
+repository-code: "https://github.com/AdamsMP92/powder_average_of_helices_semianalytical_approach"
