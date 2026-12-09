@@ -1,6 +1,6 @@
-"""Shared numerical engine for the Figure 2 and Figure 4 powder averages.
+"""Numerical orientation averages for embedded helices.
 
-The sampling follows the Euler convention used in the JAC draft,
+The Euler convention is
 
     R(alpha, beta, gamma) = Rz(alpha) Ry(beta) Rz(gamma),
 
@@ -77,7 +77,7 @@ def _van_der_corput(indices: np.ndarray, base: int) -> np.ndarray:
 
 
 def halton_sequence(num: int, dim: int, start_index: int = 1) -> np.ndarray:
-    """Small dependency-free Halton sequence used when scipy is unavailable."""
+    """Halton sequence used when SciPy is unavailable."""
     if dim > 3:
         raise ValueError("This lightweight Halton fallback only supports dim <= 3.")
     bases = (2, 3, 5)
@@ -561,7 +561,7 @@ def cube_size_sweep(
     map_count: int = 301,
     seed: int = 7,
 ) -> dict[str, np.ndarray]:
-    """Compute the fixed-cube size/sample sweep without plotting or writing files."""
+    """Return detector maps for the fixed-cube size/orientation-count sweep."""
     if LD <= 0 or q_max <= 0 or map_count < 2:
         raise ValueError("LD and q_max must be positive; map_count must be at least 2")
     if not sample_counts or any(count <= 0 for count in sample_counts):

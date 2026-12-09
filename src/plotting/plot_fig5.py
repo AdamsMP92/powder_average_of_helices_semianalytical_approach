@@ -1,4 +1,4 @@
-"""Plot Figure 5 from stored data; never starts a scattering calculation."""
+"""Plot the stored fixed-cube size/orientation-count sweep for Figure 5."""
 
 import argparse
 from pathlib import Path

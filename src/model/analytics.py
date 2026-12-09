@@ -1,9 +1,8 @@
-"""Analytical powder-average line shapes for the JAC draft.
+"""Analytical powder-averaged SANS for Gaussian and spherical embeddings.
 
-The functions in this module follow the Fourier-transform convention used in
-``main.tex``.  The returned cross sections include the magnetic prefactor
-``8*pi**3/V * b_H**2 * M_s**2`` and the support-volume factors, but no
-instrumental normalization.
+The functions use the unitary Fourier-transform convention. Cross sections
+include the magnetic prefactor ``8*pi**3/V * b_H**2 * M_s**2`` and the
+support-volume factors, without instrumental normalization.
 """
 
 from __future__ import annotations

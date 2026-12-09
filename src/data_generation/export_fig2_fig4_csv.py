@@ -42,7 +42,7 @@ ERROR_KEYS = {
 
 
 def normalized(values: np.ndarray) -> np.ndarray:
-    """Apply the same independent maximum normalization as fig2.py."""
+    """Normalize an array by its finite maximum."""
     maximum = np.nanmax(values)
     return values / maximum if maximum > 0.0 else values.copy()
 
